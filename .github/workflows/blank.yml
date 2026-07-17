@@ -22,6 +22,6 @@ jobs:
       - name: 'Verify connection'
         run: |
           gcloud auth list
-          gcloud auth config
+          gcloud config list
           echo 'connection successful'
         
